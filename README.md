@@ -10,7 +10,7 @@ Bilingual in Spanish and English (C1 — APTIS & CENNI certified).
 
 | Area | Tools |
 |---|---|
-| Languages | Python · SQL · Java · LaTeX |
+| Languages | Python · SQL · Java · C++ |
 | ML / Data | scikit-learn · Neural Networks · Pandas |
 | Visualization | Looker Studio · Tableau |
 | Systems | Native desktop apps (Java) · Relational DB design · Web dev |
