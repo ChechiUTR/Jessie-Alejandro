@@ -30,16 +30,6 @@ Bilingual in Spanish and English (C1 — APTIS & CENNI certified).
 
 ---
 
-### 📈 Financial Market & Cryptoassets Monitor
-> Real-time dashboard tracking financial markets and cryptocurrency performance.
-
-- Automated data extraction pipeline built in **Python**
-- Interactive visualization dashboard deployed in **Looker Studio**
-- Handles data cleaning and transformation for low-latency reporting
-- 📁 [`financial-monitor`](https://github.com/ChechiUTR/financial-monitor)
-
----
-
 ### 📚 Library Management System
 > Full-stack system for a library — admin app, user website, and database.
 
